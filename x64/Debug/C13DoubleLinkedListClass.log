@@ -1,0 +1,5 @@
+﻿  C13DoubleLinkedListClass.cpp
+C:\Users\user\source\repos\C13DoubleLinkedListClass\C13DoubleLinkedListClass\C13DoubleLinkedListClass.cpp(1,9): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+C:\Users\user\source\repos\C13DoubleLinkedListClass\C13DoubleLinkedListClass\C13DoubleLinkedListClass.cpp(2,9): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+C:\Users\user\source\repos\C13DoubleLinkedListClass\C13DoubleLinkedListClass\C13DoubleLinkedListClass.cpp(3,9): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  C13DoubleLinkedListClass.vcxproj -> C:\Users\user\source\repos\C13DoubleLinkedListClass\x64\Debug\C13DoubleLinkedListClass.exe
